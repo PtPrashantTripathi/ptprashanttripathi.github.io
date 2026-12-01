@@ -212,14 +212,14 @@
         {
             "name": "vedic",
             "url": "https://github.com/vedic-lang/vedic",
-            "description": "World's first working Sanskrit programming language — write code in Devanagari/Sanskrit.",
-            "banner": "https://opengraph.githubassets.com/1140b697e30ab46fc7f9da77c27ac0027796a4887542db142a7dcb51e337e94f/vedic-lang/vedic",
+            "description": "A Rust interpreter for programming with Sanskrit keywords and Devanagari syntax.",
+            "banner": "https://opengraph.githubassets.com/cef79cb4aaab3069dc05d9fb587f6e81faabdec4db3fd393e638ddb44ee5503f/vedic-lang/vedic",
             "color": "#dea584",
             "lang": "Rust",
             "date": "2022-04-11T12:06:09Z",
-            "stars": 326,
+            "stars": 327,
             "forks": 46,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "bhagavad-gita-api",
@@ -230,8 +230,8 @@
             "lang": "JavaScript",
             "date": "2020-11-19T09:58:47Z",
             "stars": 211,
-            "forks": 34,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "forks": 35,
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "PortfolioTracker",
@@ -242,8 +242,8 @@
             "lang": "Python",
             "date": "2023-10-30T19:20:07Z",
             "stars": 3,
-            "forks": 2,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "forks": 1,
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "AadhaarQRCodeReader",
@@ -254,8 +254,8 @@
             "lang": "JavaScript",
             "date": "2026-06-09T12:43:51Z",
             "stars": 6,
-            "forks": 2,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "forks": 1,
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "linkpe",
@@ -265,9 +265,9 @@
             "color": "#e34c26",
             "lang": "HTML",
             "date": "2020-10-09T08:16:31Z",
-            "stars": 99,
+            "stars": 100,
             "forks": 65,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "movieinfo",
@@ -279,7 +279,7 @@
             "date": "2020-10-06T10:02:13Z",
             "stars": 9,
             "forks": 6,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "IPL-2020-Prediction",
@@ -291,7 +291,7 @@
             "date": "2020-09-28T13:58:21Z",
             "stars": 7,
             "forks": 7,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "VedicJyotish",
@@ -302,8 +302,8 @@
             "lang": "TypeScript",
             "date": "2019-03-20T14:24:46Z",
             "stars": 25,
-            "forks": 6,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "forks": 5,
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "cloud-storage-system",
@@ -315,7 +315,7 @@
             "date": "2019-04-08T19:14:55Z",
             "stars": 17,
             "forks": 10,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "Adhyatma",
@@ -327,7 +327,7 @@
             "date": "2019-03-12T18:04:10Z",
             "stars": 9,
             "forks": 1,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "generatedOn": "2026-12-01 15:07:12.558503"
         },
         {
             "name": "php-social-networking-site",
@@ -339,7 +339,7 @@
             "date": "2019-02-23T17:05:29Z",
             "stars": 9,
             "forks": 0,
-            "generatedOn": "2026-11-01 05:13:16.885555"
+            "generatedOn": "2026-12-01 15:07:12.558503"
         }
     ],
     "contact": [
